@@ -91,7 +91,6 @@ docker build -t paddleclas:2.6.0_cuda13.0 .
 
   ```bash
   docker push waikatodatamining/paddleclas:2.6.0_cuda13.0
-  ```
   If error "no basic auth credentials" occurs, then run (enter username/password when prompted):
   
   ```bash
